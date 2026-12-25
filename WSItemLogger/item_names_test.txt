@@ -1,0 +1,15 @@
+20	Coin
+100	Refined Essence Pill
+106	Cloud-Nine Nectar
+127	Provision
+152	Sugar-Coated Haws
+247	Martial Arts Wisdoms
+4000	Beast Hide Boxing Gloves
+8002	Tigerhead Pendant
+10129	The Three Character Classic
+10259	Fuling
+10260	Narcissus
+10261	Baishao
+10566	Egg
+13250	Basic Saberplay
+13704	Water Traversing Steps

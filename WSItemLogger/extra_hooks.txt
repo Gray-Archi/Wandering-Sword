@@ -1,0 +1,8 @@
+/Script/JH.QuestManager:FinishQuest
+/Script/JH.QuestManager:JumpStep
+/Script/JH.QuestManager:DelQuest
+/Script/JH.QuestInfo:HandleFinishing
+/Script/JH.QuestInfo:HandleProcessed
+/Script/JH.QuestInfo:HandleTakeReward
+/Script/JH.QuestInfo:ProcessQuest
+/Script/JH.QuestInfo:RequestQuest

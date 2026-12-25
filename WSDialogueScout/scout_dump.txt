@@ -1,0 +1,729 @@
+
+# DUMP #1 at 1797933894
+
+## A. dialogue classes: functions and properties
+
+CLASS /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C
+  LEVEL WidgetBlueprintGeneratedClass /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:OnMouseButtonDown
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:Construct
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:BndEvt__BPMV_DialogModuleView_BTN_DialogNext_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:EVT_VisualShow
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:EVT_SyncWithGlobalInputMode
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:EVT_UpdateOptionStatus
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:EVT_DelayFocusSelf
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:ExecuteUbergraph_BPMV_DialogModuleView
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:ArenaLayoutSlot
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:BTN_DialogNext
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:IMG_GamepadTipArrow
+    PROP NameProperty /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:ArenaLayoutSlotName
+  LEVEL Class /Script/JH.DialogModuleView
+    FUNC Function /Script/JH.DialogModuleView:GetAutoPlay
+    FUNC Function /Script/JH.DialogModuleView:FocusSelfExplicitly
+    FUNC Function /Script/JH.DialogModuleView:EVT_UpdateOptionStatus
+    FUNC Function /Script/JH.DialogModuleView:EVT_ShowDebugInfo
+    FUNC Function /Script/JH.DialogModuleView:EVT_DelayFocusSelf
+    FUNC Function /Script/JH.DialogModuleView:EnableAutoPlay
+    FUNC Function /Script/JH.DialogModuleView:DisableAutoPlay
+    PROP ObjectProperty /Script/JH.DialogModuleView:VE_Main
+    PROP ObjectProperty /Script/JH.DialogModuleView:VE_Narration
+    PROP ObjectProperty /Script/JH.DialogModuleView:VE_Option
+  LEVEL Class /Script/JH.JHNeoUIGlobalModuleViewBase
+    PROP ArrayProperty /Script/JH.JHNeoUIGlobalModuleViewBase:LocalGamepadRegions
+    PROP ObjectProperty /Script/JH.JHNeoUIGlobalModuleViewBase:InputWrapper
+    PROP ObjectProperty /Script/JH.JHNeoUIGlobalModuleViewBase:Input_UI
+    PROP ObjectProperty /Script/JH.JHNeoUIGlobalModuleViewBase:GAANavi
+  LEVEL Class /Script/NeoUI.NeoUIModuleViewBase
+    PROP BoolProperty /Script/NeoUI.NeoUIModuleViewBase:bAllowSublayerInteraction
+    PROP BoolProperty /Script/NeoUI.NeoUIModuleViewBase:bPauseGameForThisMdule
+    PROP BoolProperty /Script/NeoUI.NeoUIModuleViewBase:bPauseGameInvolved
+    PROP BoolProperty /Script/NeoUI.NeoUIModuleViewBase:bDisableMouseRightButtonCloseModule
+  LEVEL Class /Script/NeoUI.NeoUILayerViewBase
+    FUNC Function /Script/NeoUI.NeoUILayerViewBase:GetLayerSlot
+  LEVEL Class /Script/NeoUI.NeoUIUniversalModuleViewBase
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:UnregisterCurrentNativeFocusWidget
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:RegisterCurrentNativeFocusWidget
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:Region_RegisterWidget
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:Region_RegisterDisplay
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:ProvideSubModuleSlotConfig
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:NotifyVMHide
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:GetSubModuleVM
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:GetSubModuleView
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:GetSlotInParent
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:GetNeoUIVM
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:GetLocalDefaultFocusElement
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:GetContainerSlot
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:FocusWidgetForScenario_Direct
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:FindFocusWidgetByTag
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:EVT_VisualShow
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:EVT_VisualHide
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:EVT_SetupSubModuleSlots
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:EVT_FocusWidgetForScenario
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:EVT_DelayFocusStart
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:EVT_AppendActiveAreaArr
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:EndFocusDefaultDelay
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:ClearCurrentNativeFocusWidget
+    FUNC Function /Script/NeoUI.NeoUIUniversalModuleViewBase:AppendActiveAreaArr
+    PROP NameProperty /Script/NeoUI.NeoUIUniversalModuleViewBase:DefaultFocusModuleKey
+    PROP BoolProperty /Script/NeoUI.NeoUIUniversalModuleViewBase:bDisableModuleRender
+    PROP MapProperty /Script/NeoUI.NeoUIUniversalModuleViewBase:SubModuleMetadatas
+    PROP MapProperty /Script/NeoUI.NeoUIUniversalModuleViewBase:SubModuleSlots
+
+CLASS /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C
+  LEVEL WidgetBlueprintGeneratedClass /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:On_IMG_Bg_MouseButtonDown_0
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:ReceiveModuleMessage
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:EVT_RenderView
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:Construct
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:EVT_ShowMainData
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:EVT_SyncWithGlobalInputMode
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:EVT_SyncInputModeWhileShow
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:BndEvt__BPVE_DialogModuleMain_NeoUIButtonBase_30_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:BndEvt__BPVE_DialogModuleMain_BTN_Auto_Start_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:BndEvt__BPVE_DialogModuleMain_BTN_Auto_Stop_K2Node_ComponentBoundEvent_2_OnButtonClickedEvent__DelegateSignature
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:ExecuteUbergraph_BPVE_DialogModuleMain
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:MoreBtnShaking
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:BTN_GotoDH
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_GotoDH
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_MoreBtn
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_MoreBtn_GP
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_Portraits
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:GP_AutoPlay
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:Image_kuang
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_BG
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_DHHint_Gamepad
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Left
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_More
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_More_GP
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Right
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Sprite_Left
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Sprite_Right
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:TXT_Name
+  LEVEL Class /Script/JH.DialogModuleMainVE
+    FUNC Function /Script/JH.DialogModuleMainVE:UpdateAutoPlayBtn
+    FUNC Function /Script/JH.DialogModuleMainVE:StopAutoPlay
+    FUNC Function /Script/JH.DialogModuleMainVE:StartAutoPlay
+    FUNC Function /Script/JH.DialogModuleMainVE:EVT_SyncInputModeWhileShow
+    FUNC Function /Script/JH.DialogModuleMainVE:EVT_ShowMainData
+    FUNC Function /Script/JH.DialogModuleMainVE:EVT_ChangeFontSize
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:AnalogDetector
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:InputManager
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE0
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE1
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE2
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TXT_Cont
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:SB_Text
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Start
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Stop
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:CT_AutoPlay
+
+CLASS /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C
+  LEVEL WidgetBlueprintGeneratedClass /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:EVT_SetupHierarchy
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:EVT_RenderView
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:EVT_ShowOption
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:EVT_FocusDefaultOption
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:ExecuteUbergraph_BPVE_DialogModuleOption
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:NeoUIImageBase_114
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:NeoUIImageBase_178
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op1
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op2
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op3
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op4
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op5
+  LEVEL Class /Script/JH.DialogModuleListVE
+    FUNC Function /Script/JH.DialogModuleListVE:EVT_ShowOption
+    FUNC Function /Script/JH.DialogModuleListVE:EVT_FocusDefaultOption
+
+CLASS /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C
+  LEVEL WidgetBlueprintGeneratedClass /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:Construct
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BndEvt__BPVE_DialogModuleOptionElement_BTN_Option_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:EVT_RenderView
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BndEvt__BPVE_DialogModuleOptionElement_BTN_DialogOption_K2Node_ComponentBoundEvent_2_JHNeoUIGamepadConfirmButtonClicked__DelegateSignature
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:ExecuteUbergraph_BPVE_DialogModuleOptionElement
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont
+  LEVEL Class /Script/JH.DialogModuleListElementVE
+    FUNC Function /Script/JH.DialogModuleListElementVE:RequestFocus
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+
+CLASS /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C
+  LEVEL WidgetBlueprintGeneratedClass /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:On_IMG_Bg_MouseButtonDown_0
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:Construct
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:ReceiveModuleMessage
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:EVT_RenderView
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:EVT_ShowMainData
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:EVT_SyncWithGlobalInputMode
+    FUNC Function /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:ExecuteUbergraph_BPVE_DialogModule_Narration
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:MoreBtnShaking
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:CT_MoreBtn
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:IMG_BG
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:IMG_More
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:IMG_More_GP
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:TXT_Name
+  LEVEL Class /Script/JH.DialogModuleMainVE
+    FUNC Function /Script/JH.DialogModuleMainVE:UpdateAutoPlayBtn
+    FUNC Function /Script/JH.DialogModuleMainVE:StopAutoPlay
+    FUNC Function /Script/JH.DialogModuleMainVE:StartAutoPlay
+    FUNC Function /Script/JH.DialogModuleMainVE:EVT_SyncInputModeWhileShow
+    FUNC Function /Script/JH.DialogModuleMainVE:EVT_ShowMainData
+    FUNC Function /Script/JH.DialogModuleMainVE:EVT_ChangeFontSize
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:AnalogDetector
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:InputManager
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE0
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE1
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE2
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TXT_Cont
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:SB_Text
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Start
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Stop
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:CT_AutoPlay
+
+## B. live instances (1)
+
+INSTANCES BPMV_DialogModuleView_C: 1
+  OBJ visible=false BPMV_DialogModuleView_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:ArenaLayoutSlot -> NeoUINamedSlot /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.ArenaLayoutSlot
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:BTN_DialogNext -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.BTN_DialogNext
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:IMG_GamepadTipArrow -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.IMG_GamepadTipArrow
+    PROP NameProperty /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:ArenaLayoutSlotName = ArenaLayoutSlot
+    PROP ObjectProperty /Script/JH.DialogModuleView:VE_Main -> BPVE_DialogModuleMain_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main
+    PROP ObjectProperty /Script/JH.DialogModuleView:VE_Narration -> BPVE_DialogModule_Narration_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration
+    PROP ObjectProperty /Script/JH.DialogModuleView:VE_Option -> BPVE_DialogModuleOption_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option
+    PROP ArrayProperty /Script/JH.JHNeoUIGlobalModuleViewBase:LocalGamepadRegions
+    PROP ObjectProperty /Script/JH.JHNeoUIGlobalModuleViewBase:InputWrapper -> JHGamepadInputPlatformWrapper /Engine/Transient.JHGamepadInputPlatformWrapper_2147480173
+    PROP ObjectProperty /Script/JH.JHNeoUIGlobalModuleViewBase:Input_UI -> JHGamepadInputManager_UI /Engine/Transient.JHGamepadInputManager_UI_2147480174
+    PROP ObjectProperty /Script/JH.JHNeoUIGlobalModuleViewBase:GAANavi -> GamepadActiveAreaGlobalNavigator /Engine/Transient.GamepadActiveAreaGlobalNavigator_2147480175
+    PROP BoolProperty /Script/NeoUI.NeoUIModuleViewBase:bAllowSublayerInteraction = false
+    PROP BoolProperty /Script/NeoUI.NeoUIModuleViewBase:bPauseGameForThisMdule = false
+    PROP BoolProperty /Script/NeoUI.NeoUIModuleViewBase:bPauseGameInvolved = false
+    PROP BoolProperty /Script/NeoUI.NeoUIModuleViewBase:bDisableMouseRightButtonCloseModule = false
+    PROP NameProperty /Script/NeoUI.NeoUIUniversalModuleViewBase:DefaultFocusModuleKey = None
+    PROP BoolProperty /Script/NeoUI.NeoUIUniversalModuleViewBase:bDisableModuleRender = false
+    PROP MapProperty /Script/NeoUI.NeoUIUniversalModuleViewBase:SubModuleMetadatas
+    PROP MapProperty /Script/NeoUI.NeoUIUniversalModuleViewBase:SubModuleSlots
+
+INSTANCES BPVE_DialogModuleMain_C: 2
+  OBJ visible=false BPVE_DialogModuleMain_C /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:WidgetTree.VE_Main
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:MoreBtnShaking -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:BTN_GotoDH -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_GotoDH -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_MoreBtn -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_MoreBtn_GP -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_Portraits -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:GP_AutoPlay -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:Image_kuang -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_BG -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_DHHint_Gamepad -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Left -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_More -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_More_GP -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Right -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Sprite_Left -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Sprite_Right -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:TXT_Name -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:AnalogDetector -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:InputManager -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE0 -> DataTable /Game/JH/Tables/TextStyle_Dialog_0.TextStyle_Dialog_0
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE1 -> DataTable /Game/JH/Tables/TextStyle_Dialog_1.TextStyle_Dialog_1
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE2 -> DataTable /Game/JH/Tables/TextStyle_Dialog_2.TextStyle_Dialog_2
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TXT_Cont -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:SB_Text -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Start -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Stop -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:CT_AutoPlay -> nil
+  OBJ visible=true BPVE_DialogModuleMain_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:MoreBtnShaking -> WidgetAnimation /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:MoreBtnShaking_INST
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:BTN_GotoDH -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.BTN_GotoDH
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_GotoDH -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.CT_GotoDH
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_MoreBtn -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.CT_MoreBtn
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_MoreBtn_GP -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.CT_MoreBtn_GP
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_Portraits -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.CT_Portraits
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:GP_AutoPlay -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.GP_AutoPlay
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:Image_kuang -> Image /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.Image_kuang
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_BG -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.IMG_BG
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_DHHint_Gamepad -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.IMG_DHHint_Gamepad
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Left -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.IMG_Left
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_More -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.IMG_More
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_More_GP -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.IMG_More_GP
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Right -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.IMG_Right
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Sprite_Left -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.IMG_Sprite_Left
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Sprite_Right -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.IMG_Sprite_Right
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:TXT_Name -> NeoUITextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.TXT_Name
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:AnalogDetector -> JHGamepadInputPlatformWrapper /Engine/Transient.JHGamepadInputPlatformWrapper_2147480198
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:InputManager -> JHGamepadInputManager_UILocal /Engine/Transient.JHGamepadInputManager_UILocal_2147480199
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE0 -> DataTable /Game/JH/Tables/TextStyle_Dialog_0.TextStyle_Dialog_0
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE1 -> DataTable /Game/JH/Tables/TextStyle_Dialog_1.TextStyle_Dialog_1
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE2 -> DataTable /Game/JH/Tables/TextStyle_Dialog_2.TextStyle_Dialog_2
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TXT_Cont -> RichTextBlock /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.TXT_Cont
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:SB_Text -> NeoUIScrollBox_CustomScrollBar /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.SB_Text
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Start -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.BTN_Auto_Start
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Stop -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.BTN_Auto_Stop
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:CT_AutoPlay -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.CT_AutoPlay
+
+INSTANCES BPVE_DialogModuleOption_C: 2
+  OBJ visible=false BPVE_DialogModuleOption_C /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:WidgetTree.VE_Option
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:NeoUIImageBase_114 -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:NeoUIImageBase_178 -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op1 -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op2 -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op3 -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op4 -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op5 -> nil
+  OBJ visible=true BPVE_DialogModuleOption_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:NeoUIImageBase_114 -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.NeoUIImageBase_114
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:NeoUIImageBase_178 -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.NeoUIImageBase_178
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op1 -> BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op1
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op2 -> BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op2
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op3 -> BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op3
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op4 -> BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op4
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op5 -> BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op5
+
+INSTANCES BPVE_DialogModuleOptionElement_C: 10
+  OBJ visible=false BPVE_DialogModuleOptionElement_C /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:WidgetTree.VE_Op1
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> nil
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 0
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> nil
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+  OBJ visible=false BPVE_DialogModuleOptionElement_C /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:WidgetTree.VE_Op2
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> nil
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 1
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> nil
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+  OBJ visible=false BPVE_DialogModuleOptionElement_C /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:WidgetTree.VE_Op3
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> nil
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 2
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> nil
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+  OBJ visible=false BPVE_DialogModuleOptionElement_C /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:WidgetTree.VE_Op4
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> nil
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 3
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> nil
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+  OBJ visible=false BPVE_DialogModuleOptionElement_C /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:WidgetTree.VE_Op5
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> nil
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 4
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> nil
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+  OBJ visible=true BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op1
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> JHGPCBtn_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op1.WidgetTree.BTN_DialogOption
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op1.WidgetTree.BTN_Option
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> JHGPCBtn_ActiveBG_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op1.WidgetTree.JHGPCBtn_ActiveBG
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> NeoUIRichTextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op1.WidgetTree.RTXT_Cont
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 0
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op1.WidgetTree.CT_Gamepad
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op1.WidgetTree.IMG_GamepadFocused
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+  OBJ visible=true BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op2
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> JHGPCBtn_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op2.WidgetTree.BTN_DialogOption
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op2.WidgetTree.BTN_Option
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> JHGPCBtn_ActiveBG_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op2.WidgetTree.JHGPCBtn_ActiveBG
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> NeoUIRichTextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op2.WidgetTree.RTXT_Cont
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 1
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op2.WidgetTree.CT_Gamepad
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op2.WidgetTree.IMG_GamepadFocused
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+  OBJ visible=false BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op3
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> JHGPCBtn_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op3.WidgetTree.BTN_DialogOption
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op3.WidgetTree.BTN_Option
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> JHGPCBtn_ActiveBG_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op3.WidgetTree.JHGPCBtn_ActiveBG
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> NeoUIRichTextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op3.WidgetTree.RTXT_Cont
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 2
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op3.WidgetTree.CT_Gamepad
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op3.WidgetTree.IMG_GamepadFocused
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+  OBJ visible=false BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op4
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> JHGPCBtn_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op4.WidgetTree.BTN_DialogOption
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op4.WidgetTree.BTN_Option
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> JHGPCBtn_ActiveBG_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op4.WidgetTree.JHGPCBtn_ActiveBG
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> NeoUIRichTextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op4.WidgetTree.RTXT_Cont
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 3
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op4.WidgetTree.CT_Gamepad
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op4.WidgetTree.IMG_GamepadFocused
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+  OBJ visible=false BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op5
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> JHGPCBtn_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op5.WidgetTree.BTN_DialogOption
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op5.WidgetTree.BTN_Option
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> JHGPCBtn_ActiveBG_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op5.WidgetTree.JHGPCBtn_ActiveBG
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> NeoUIRichTextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op5.WidgetTree.RTXT_Cont
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 4
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op5.WidgetTree.CT_Gamepad
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op5.WidgetTree.IMG_GamepadFocused
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+
+INSTANCES BPVE_DialogModule_Narration_C: 2
+  OBJ visible=false BPVE_DialogModule_Narration_C /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:WidgetTree.VE_Narration
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:MoreBtnShaking -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:CT_MoreBtn -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:IMG_BG -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:IMG_More -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:IMG_More_GP -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:TXT_Name -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:AnalogDetector -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:InputManager -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE0 -> DataTable /Game/JH/Tables/TextStyle_Dialog_0.TextStyle_Dialog_0
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE1 -> DataTable /Game/JH/Tables/TextStyle_Dialog_1.TextStyle_Dialog_1
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE2 -> DataTable /Game/JH/Tables/TextStyle_Dialog_2.TextStyle_Dialog_2
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TXT_Cont -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:SB_Text -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Start -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Stop -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:CT_AutoPlay -> nil
+  OBJ visible=false BPVE_DialogModule_Narration_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:MoreBtnShaking -> WidgetAnimation /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:MoreBtnShaking_INST
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:CT_MoreBtn -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.CT_MoreBtn
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:IMG_BG -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.IMG_BG
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:IMG_More -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.IMG_More
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:IMG_More_GP -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.IMG_More_GP
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:TXT_Name -> NeoUITextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.TXT_Name
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:AnalogDetector -> JHGamepadInputPlatformWrapper /Engine/Transient.JHGamepadInputPlatformWrapper_2147480194
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:InputManager -> JHGamepadInputManager_UILocal /Engine/Transient.JHGamepadInputManager_UILocal_2147480195
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE0 -> DataTable /Game/JH/Tables/TextStyle_Dialog_0.TextStyle_Dialog_0
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE1 -> DataTable /Game/JH/Tables/TextStyle_Dialog_1.TextStyle_Dialog_1
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE2 -> DataTable /Game/JH/Tables/TextStyle_Dialog_2.TextStyle_Dialog_2
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TXT_Cont -> RichTextBlock /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.TXT_Cont
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:SB_Text -> NeoUIScrollBox /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.SB_Text
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Start -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.BTN_Auto_Start
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Stop -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.BTN_Auto_Stop
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:CT_AutoPlay -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.CT_AutoPlay
+
+## C. visible text on screen (1)
+NeoUITextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_JHUIHUD_C_2147482281.WidgetTree.GlobalNaviBar.WidgetTree.Btn_DialogHistory.WidgetTree.txt	Memories
+NeoUITextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.TXT_Name	宇文逸
+NeoUITextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_JHUIHUD_C_2147482281.WidgetTree.GlobalNaviBar.WidgetTree.Btn_DialogHistory.WidgetTree.txt	Memories
+NeoUITextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.TXT_Name	宇文逸
+RichTextBlock /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.TXT_Cont	你<R>对话</>你如今一旦长久静卧不动，则会经脉阻塞，渐致四肢僵残，心脉衰竭…… 到那时，便是华佗在世也无力回天了。你如今一旦长久静卧不动，则会经脉阻塞，渐致四肢僵残，心脉衰竭…… 你<R>对话</>你如今一旦长久静卧不动，则会经脉阻塞，渐致四肢僵残，心脉衰竭…… 到那时，便是华佗在世也无力回天了。你如今一旦长久静卧不动，则会经脉阻塞，渐致四肢僵残，心脉衰竭…… 
+RichTextBlock /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.TXT_Cont	你<R>对话</>你如今一旦长久静卧不动，则会经脉阻塞，渐致四肢僵残，心脉衰竭…… 到那时，便是华佗在世也无力回天了。你如今一旦长久静卧不动，则会经脉阻塞，渐致四肢僵残，心脉衰竭…… 你<R>对话</>你如今一旦长久静卧不动，则会经脉阻塞，渐致四肢僵残，心脉衰竭…… 到那时，便是华佗在世也无力回天了。你如今一旦长久静卧不动，则会经脉阻塞，渐致四肢僵残，心脉衰竭…… 
+NeoUIRichTextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op3.WidgetTree.RTXT_Cont	选项最<G>多五个</>文字上限十个
+NeoUIRichTextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op4.WidgetTree.RTXT_Cont	选项最<G>多五个</>文字上限十个
+NeoUIRichTextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op5.WidgetTree.RTXT_Cont	选项最<G>多五个</>文字上限十个
+
+# DUMP #2 at 1797933919
+
+## B. live instances (2)
+
+INSTANCES BPMV_DialogModuleView_C: 1
+  OBJ visible=true BPMV_DialogModuleView_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:ArenaLayoutSlot -> NeoUINamedSlot /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.ArenaLayoutSlot
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:BTN_DialogNext -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.BTN_DialogNext
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:IMG_GamepadTipArrow -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.IMG_GamepadTipArrow
+    PROP NameProperty /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:ArenaLayoutSlotName = ArenaLayoutSlot
+    PROP ObjectProperty /Script/JH.DialogModuleView:VE_Main -> BPVE_DialogModuleMain_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main
+    PROP ObjectProperty /Script/JH.DialogModuleView:VE_Narration -> BPVE_DialogModule_Narration_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration
+    PROP ObjectProperty /Script/JH.DialogModuleView:VE_Option -> BPVE_DialogModuleOption_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option
+    PROP ArrayProperty /Script/JH.JHNeoUIGlobalModuleViewBase:LocalGamepadRegions
+    PROP ObjectProperty /Script/JH.JHNeoUIGlobalModuleViewBase:InputWrapper -> JHGamepadInputPlatformWrapper /Engine/Transient.JHGamepadInputPlatformWrapper_2147480173
+    PROP ObjectProperty /Script/JH.JHNeoUIGlobalModuleViewBase:Input_UI -> JHGamepadInputManager_UI /Engine/Transient.JHGamepadInputManager_UI_2147480174
+    PROP ObjectProperty /Script/JH.JHNeoUIGlobalModuleViewBase:GAANavi -> GamepadActiveAreaGlobalNavigator /Engine/Transient.GamepadActiveAreaGlobalNavigator_2147480175
+    PROP BoolProperty /Script/NeoUI.NeoUIModuleViewBase:bAllowSublayerInteraction = false
+    PROP BoolProperty /Script/NeoUI.NeoUIModuleViewBase:bPauseGameForThisMdule = false
+    PROP BoolProperty /Script/NeoUI.NeoUIModuleViewBase:bPauseGameInvolved = false
+    PROP BoolProperty /Script/NeoUI.NeoUIModuleViewBase:bDisableMouseRightButtonCloseModule = false
+    PROP NameProperty /Script/NeoUI.NeoUIUniversalModuleViewBase:DefaultFocusModuleKey = None
+    PROP BoolProperty /Script/NeoUI.NeoUIUniversalModuleViewBase:bDisableModuleRender = false
+    PROP MapProperty /Script/NeoUI.NeoUIUniversalModuleViewBase:SubModuleMetadatas
+    PROP MapProperty /Script/NeoUI.NeoUIUniversalModuleViewBase:SubModuleSlots
+
+INSTANCES BPVE_DialogModuleMain_C: 2
+  OBJ visible=false BPVE_DialogModuleMain_C /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:WidgetTree.VE_Main
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:MoreBtnShaking -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:BTN_GotoDH -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_GotoDH -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_MoreBtn -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_MoreBtn_GP -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_Portraits -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:GP_AutoPlay -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:Image_kuang -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_BG -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_DHHint_Gamepad -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Left -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_More -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_More_GP -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Right -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Sprite_Left -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Sprite_Right -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:TXT_Name -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:AnalogDetector -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:InputManager -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE0 -> DataTable /Game/JH/Tables/TextStyle_Dialog_0.TextStyle_Dialog_0
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE1 -> DataTable /Game/JH/Tables/TextStyle_Dialog_1.TextStyle_Dialog_1
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE2 -> DataTable /Game/JH/Tables/TextStyle_Dialog_2.TextStyle_Dialog_2
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TXT_Cont -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:SB_Text -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Start -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Stop -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:CT_AutoPlay -> nil
+  OBJ visible=true BPVE_DialogModuleMain_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:MoreBtnShaking -> WidgetAnimation /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:MoreBtnShaking_INST
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:BTN_GotoDH -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.BTN_GotoDH
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_GotoDH -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.CT_GotoDH
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_MoreBtn -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.CT_MoreBtn
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_MoreBtn_GP -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.CT_MoreBtn_GP
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:CT_Portraits -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.CT_Portraits
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:GP_AutoPlay -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.GP_AutoPlay
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:Image_kuang -> Image /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.Image_kuang
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_BG -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.IMG_BG
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_DHHint_Gamepad -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.IMG_DHHint_Gamepad
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Left -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.IMG_Left
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_More -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.IMG_More
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_More_GP -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.IMG_More_GP
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Right -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.IMG_Right
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Sprite_Left -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.IMG_Sprite_Left
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:IMG_Sprite_Right -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.IMG_Sprite_Right
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleMain.BPVE_DialogModuleMain_C:TXT_Name -> NeoUITextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.TXT_Name
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:AnalogDetector -> JHGamepadInputPlatformWrapper /Engine/Transient.JHGamepadInputPlatformWrapper_2147480198
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:InputManager -> JHGamepadInputManager_UILocal /Engine/Transient.JHGamepadInputManager_UILocal_2147480199
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE0 -> DataTable /Game/JH/Tables/TextStyle_Dialog_0.TextStyle_Dialog_0
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE1 -> DataTable /Game/JH/Tables/TextStyle_Dialog_1.TextStyle_Dialog_1
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE2 -> DataTable /Game/JH/Tables/TextStyle_Dialog_2.TextStyle_Dialog_2
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TXT_Cont -> RichTextBlock /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.TXT_Cont
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:SB_Text -> NeoUIScrollBox_CustomScrollBar /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.SB_Text
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Start -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.BTN_Auto_Start
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Stop -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.BTN_Auto_Stop
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:CT_AutoPlay -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.CT_AutoPlay
+
+INSTANCES BPVE_DialogModuleOption_C: 2
+  OBJ visible=false BPVE_DialogModuleOption_C /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:WidgetTree.VE_Option
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:NeoUIImageBase_114 -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:NeoUIImageBase_178 -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op1 -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op2 -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op3 -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op4 -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op5 -> nil
+  OBJ visible=true BPVE_DialogModuleOption_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:NeoUIImageBase_114 -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.NeoUIImageBase_114
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:NeoUIImageBase_178 -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.NeoUIImageBase_178
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op1 -> BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op1
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op2 -> BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op2
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op3 -> BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op3
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op4 -> BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op4
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:VE_Op5 -> BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op5
+
+INSTANCES BPVE_DialogModuleOptionElement_C: 10
+  OBJ visible=false BPVE_DialogModuleOptionElement_C /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:WidgetTree.VE_Op1
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> nil
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 0
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> nil
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+  OBJ visible=false BPVE_DialogModuleOptionElement_C /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:WidgetTree.VE_Op2
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> nil
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 1
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> nil
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+  OBJ visible=false BPVE_DialogModuleOptionElement_C /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:WidgetTree.VE_Op3
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> nil
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 2
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> nil
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+  OBJ visible=false BPVE_DialogModuleOptionElement_C /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:WidgetTree.VE_Op4
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> nil
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 3
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> nil
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+  OBJ visible=false BPVE_DialogModuleOptionElement_C /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOption.BPVE_DialogModuleOption_C:WidgetTree.VE_Op5
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> nil
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 4
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> nil
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+  OBJ visible=true BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op1
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> JHGPCBtn_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op1.WidgetTree.BTN_DialogOption
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op1.WidgetTree.BTN_Option
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> JHGPCBtn_ActiveBG_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op1.WidgetTree.JHGPCBtn_ActiveBG
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> NeoUIRichTextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op1.WidgetTree.RTXT_Cont
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 0
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op1.WidgetTree.CT_Gamepad
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op1.WidgetTree.IMG_GamepadFocused
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+  OBJ visible=true BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op2
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> JHGPCBtn_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op2.WidgetTree.BTN_DialogOption
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op2.WidgetTree.BTN_Option
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> JHGPCBtn_ActiveBG_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op2.WidgetTree.JHGPCBtn_ActiveBG
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> NeoUIRichTextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op2.WidgetTree.RTXT_Cont
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 1
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op2.WidgetTree.CT_Gamepad
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op2.WidgetTree.IMG_GamepadFocused
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+  OBJ visible=false BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op3
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> JHGPCBtn_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op3.WidgetTree.BTN_DialogOption
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op3.WidgetTree.BTN_Option
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> JHGPCBtn_ActiveBG_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op3.WidgetTree.JHGPCBtn_ActiveBG
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> NeoUIRichTextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op3.WidgetTree.RTXT_Cont
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 2
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op3.WidgetTree.CT_Gamepad
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op3.WidgetTree.IMG_GamepadFocused
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+  OBJ visible=false BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op4
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> JHGPCBtn_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op4.WidgetTree.BTN_DialogOption
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op4.WidgetTree.BTN_Option
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> JHGPCBtn_ActiveBG_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op4.WidgetTree.JHGPCBtn_ActiveBG
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> NeoUIRichTextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op4.WidgetTree.RTXT_Cont
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 3
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op4.WidgetTree.CT_Gamepad
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op4.WidgetTree.IMG_GamepadFocused
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+  OBJ visible=false BPVE_DialogModuleOptionElement_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op5
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_DialogOption -> JHGPCBtn_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op5.WidgetTree.BTN_DialogOption
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:BTN_Option -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op5.WidgetTree.BTN_Option
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:JHGPCBtn_ActiveBG -> JHGPCBtn_ActiveBG_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op5.WidgetTree.JHGPCBtn_ActiveBG
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModuleOptionElement.BPVE_DialogModuleOptionElement_C:RTXT_Cont -> NeoUIRichTextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op5.WidgetTree.RTXT_Cont
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionIndex = 4
+    PROP IntProperty /Script/JH.DialogModuleListElementVE:OptionID = 0
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:CT_Gamepad -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op5.WidgetTree.CT_Gamepad
+    PROP ObjectProperty /Script/JH.DialogModuleListElementVE:IMG_GamepadFocused -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op5.WidgetTree.IMG_GamepadFocused
+    PROP MulticastInlineDelegateProperty /Script/JH.DialogModuleListElementVE:OnOptionClick
+
+INSTANCES BPVE_DialogModule_Narration_C: 2
+  OBJ visible=false BPVE_DialogModule_Narration_C /Game/JH/JHNeoUI/Modules/Dialog/BPMV_DialogModuleView.BPMV_DialogModuleView_C:WidgetTree.VE_Narration
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:MoreBtnShaking -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:CT_MoreBtn -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:IMG_BG -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:IMG_More -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:IMG_More_GP -> nil
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:TXT_Name -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:AnalogDetector -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:InputManager -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE0 -> DataTable /Game/JH/Tables/TextStyle_Dialog_0.TextStyle_Dialog_0
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE1 -> DataTable /Game/JH/Tables/TextStyle_Dialog_1.TextStyle_Dialog_1
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE2 -> DataTable /Game/JH/Tables/TextStyle_Dialog_2.TextStyle_Dialog_2
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TXT_Cont -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:SB_Text -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Start -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Stop -> nil
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:CT_AutoPlay -> nil
+  OBJ visible=false BPVE_DialogModule_Narration_C /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration
+    PROP StructProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:UberGraphFrame
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:MoreBtnShaking -> WidgetAnimation /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:MoreBtnShaking_INST
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:CT_MoreBtn -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.CT_MoreBtn
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:IMG_BG -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.IMG_BG
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:IMG_More -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.IMG_More
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:IMG_More_GP -> NeoUIImageBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.IMG_More_GP
+    PROP ObjectProperty /Game/JH/JHNeoUI/Modules/Dialog/BPVE_DialogModule_Narration.BPVE_DialogModule_Narration_C:TXT_Name -> NeoUITextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.TXT_Name
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:AnalogDetector -> JHGamepadInputPlatformWrapper /Engine/Transient.JHGamepadInputPlatformWrapper_2147480194
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:InputManager -> JHGamepadInputManager_UILocal /Engine/Transient.JHGamepadInputManager_UILocal_2147480195
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE0 -> DataTable /Game/JH/Tables/TextStyle_Dialog_0.TextStyle_Dialog_0
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE1 -> DataTable /Game/JH/Tables/TextStyle_Dialog_1.TextStyle_Dialog_1
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TEXT_STYLE2 -> DataTable /Game/JH/Tables/TextStyle_Dialog_2.TextStyle_Dialog_2
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:TXT_Cont -> RichTextBlock /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.TXT_Cont
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:SB_Text -> NeoUIScrollBox /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.SB_Text
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Start -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.BTN_Auto_Start
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:BTN_Auto_Stop -> NeoUIButtonBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.BTN_Auto_Stop
+    PROP ObjectProperty /Script/JH.DialogModuleMainVE:CT_AutoPlay -> NeoUICanvasPanelBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.CT_AutoPlay
+
+## C. visible text on screen (2)
+NeoUITextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_JHUIHUD_C_2147482281.WidgetTree.GlobalNaviBar.WidgetTree.Btn_DialogHistory.WidgetTree.txt	Memories
+NeoUITextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.TXT_Name	Yuwen Yi
+NeoUITextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_JHUIHUD_C_2147482281.WidgetTree.GlobalNaviBar.WidgetTree.Btn_DialogHistory.WidgetTree.txt	Memories
+NeoUITextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.TXT_Name	Yuwen Yi
+RichTextBlock /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Main.WidgetTree.TXT_Cont	(Crap! If we get caught in the middle of this, we'll be in deep trouble!)
+RichTextBlock /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Narration.WidgetTree.TXT_Cont	你<R>对话</>你如今一旦长久静卧不动，则会经脉阻塞，渐致四肢僵残，心脉衰竭…… 到那时，便是华佗在世也无力回天了。你如今一旦长久静卧不动，则会经脉阻塞，渐致四肢僵残，心脉衰竭…… 你<R>对话</>你如今一旦长久静卧不动，则会经脉阻塞，渐致四肢僵残，心脉衰竭…… 到那时，便是华佗在世也无力回天了。你如今一旦长久静卧不动，则会经脉阻塞，渐致四肢僵残，心脉衰竭…… 
+NeoUIRichTextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op1.WidgetTree.RTXT_Cont	Leave quickly
+NeoUIRichTextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op2.WidgetTree.RTXT_Cont	Offer advice
+NeoUIRichTextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op3.WidgetTree.RTXT_Cont	选项最<G>多五个</>文字上限十个
+NeoUIRichTextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op4.WidgetTree.RTXT_Cont	选项最<G>多五个</>文字上限十个
+NeoUIRichTextBlockBase /Engine/Transient.GameEngine_2147482617:BP_GameInstance_C_2147482603.BPMV_DialogModuleView_C_2147480203.WidgetTree.VE_Option.WidgetTree.VE_Op5.WidgetTree.RTXT_Cont	选项最<G>多五个</>文字上限十个

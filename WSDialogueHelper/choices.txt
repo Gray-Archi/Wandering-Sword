@@ -1,0 +1,8 @@
+# WSDialogueHelper rules. One rule per line:   text seen in the menu | text of the option to pick
+# - Left side: any piece of text from ANY option in the menu (not case sensitive).
+# - Right side: a piece of the option text to click, or #2 to click the 2nd option.
+# - Lines starting with # are ignored.
+# Every choice menu you meet is written to dialogue_log.txt, so you can copy the texts from there.
+#
+# Test rule (first prologue quest, harmless): picks "Offer advice"
+Leave quickly | Offer advice
